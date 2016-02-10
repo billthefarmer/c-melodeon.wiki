@@ -2,7 +2,7 @@
 
 A linux version has been released using [Gtk+](http://www.gtk.org).
 
-![http://melodeon.googlecode.com/files/Screenshot-Melodeon.png](http://melodeon.googlecode.com/files/Screenshot-Melodeon.png)
+![http://melodeon.googlecode.com/files/Screenshot-Melodeon.png](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/melodeon/Screenshot-Melodeon.png)
 
 ## Issues ##
 
